@@ -5,6 +5,6 @@
 
 ## Covered Routes
 
-- ALL:/health
-- GET:/api/users
+- GET:/users
+- POST:/users
 - QUERY:name

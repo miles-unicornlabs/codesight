@@ -1,9 +1,14 @@
 # Routes
 
-- `ALL` `/path` [auth, db, cache, queue, email, payment, upload, ai]
-- `ALL` `/api` [auth, db, cache, queue, email, payment, upload, ai]
-- `ALL` `/health` [auth, db] ✓
-- `GET` `/api/users` [auth, db] ✓
+### fastapi
+
+- `GET` `/users` params() ✓
+- `POST` `/users` params() ✓
+
+### django
+
+- `ALL` `/api/users/` params()
+- `ALL` `/api/users/<int:id>/` params(id)
 
 ## GraphQL
 

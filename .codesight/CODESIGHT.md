@@ -1,6 +1,6 @@
 # codesight — AI Context Map
 
-> **Stack:** raw-http | none | unknown | typescript
+> **Stack:** fastapi, django | django | unknown | typescript
 
 > 4 routes + 1 graphql + 3 ws | 0 models | 0 components | 35 lib files | 6 env vars | 5 middleware | 6 events | 60% test coverage
 > **Token savings:** this file is ~3,200 tokens. Without it, AI exploration would cost ~24,600 tokens. **Saves ~21,400 tokens per conversation.**
@@ -9,10 +9,15 @@
 
 # Routes
 
-- `ALL` `/path` [auth, db, cache, queue, email, payment, upload, ai]
-- `ALL` `/api` [auth, db, cache, queue, email, payment, upload, ai]
-- `ALL` `/health` [auth, db] ✓
-- `GET` `/api/users` [auth, db] ✓
+### fastapi
+
+- `GET` `/users` params() ✓
+- `POST` `/users` params() ✓
+
+### django
+
+- `ALL` `/api/users/` params()
+- `ALL` `/api/users/<int:id>/` params(id)
 
 ## GraphQL
 
@@ -228,8 +233,8 @@
 
 ## Covered Routes
 
-- ALL:/health
-- GET:/api/users
+- GET:/users
+- POST:/users
 - QUERY:name
 
 ---
